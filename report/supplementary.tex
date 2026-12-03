@@ -1,0 +1,304 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\graphicspath{{../results/figures/}}
+\newcommand{\tab}[1]{\input{../results/tables/tex/#1.tex}}
+\newcommand{\wtab}[1]{\resizebox{\linewidth}{!}{\input{../results/tables/tex/#1.tex}}}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=1pt,topsep=2pt}
+\setlength{\parskip}{3pt}
+
+\title{\textbf{CENG 463 -- Take-Home Midterm}\\Supplementary material: all tables and figures}
+\author{Ya\u{g}\i zhan Da\u{g} \quad Student ID: 320201107}
+\date{December 2026}
+\begin{document}
+\sloppy
+\maketitle
+\noindent This supplement collects every table and figure produced by the code (also stored as CSV/PDF in \texttt{results/}), grouped by question; the discussion is in the 7-page main report. Code: \url{https://github.com/yagizhan-alt/ceng463-midterm}.
+
+\section*{Question 1: Data preparation and leakage}
+\addcontentsline{toc}{section}{Question 1}
+\begin{table}[t]\centering\small
+\caption{Q1 dataset audit (raw file, 48{,}842 rows). ``$>3$IQR'' counts values outside $[Q_1-3\,\mathrm{IQR},\,Q_3+3\,\mathrm{IQR}]$.}\label{tab:audit}
+\wtab{q1_audit}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=.72\linewidth]{q1_class_missing.pdf}
+\caption{Class distribution after de-duplication and the share of missing values per column.}\label{fig:classmiss}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\caption{Absolute deviation (percentage points) of the partition positive rate from the population rate over 500 repetitions.}\label{tab:strat}
+\tab{q1_strat}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Leakage demonstration D2 (mean $\pm$ SD over 20 repeats, ROC-AUC).}\label{tab:leak}
+\tab{q1_leak}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.70\linewidth]{q1_leakage.pdf}
+\caption{Q1d: invalid (red) versus valid (blue) cross-validation and the true held-out performance (grey).}\label{fig:leak}
+\end{figure}
+
+\begin{figure}[!htbp]\centering
+\begin{tikzpicture}[node distance=4mm and 6mm, every node/.style={font=\scriptsize},
+  box/.style={draw,rounded corners,align=center,fill=#1!12,minimum height=8mm}, box/.default=blue,
+  arr/.style={-{Latex[length=2mm]}}]
+\node[box=gray] (raw) {Raw Adult\\48{,}842 rows};
+\node[box=gray,right=of raw] (clean) {label-free cleaning\\drop 52 dups,\\fnlwgt, education};
+\node[box=orange,right=of clean] (split) {stratified split\\seed 463};
+\node[box=green,above right=2mm and 8mm of split] (tr) {TRAIN 29{,}274};
+\node[box=yellow,right=8mm of split] (va) {VALIDATION 9{,}758};
+\node[box=red,below right=2mm and 8mm of split] (te) {TEST 9{,}758\\sealed};
+\node[box,right=10mm of tr,yshift=6mm] (fit) {Pipeline.fit\\(impute, encode,\\scale, model)};
+\node[box,right=of va] (sel) {select hyper-params\\(macro-F1); robustness;\\bootstrap; criteria table};
+\node[box=green,right=6mm of fit] (cv) {5-fold CV inside\\train (Q3 tuning,\\Q5a variability)};
+\node[box=purple,right=of sel] (freeze) {FREEZE params\\+ selection rule};
+\node[box=red,right=of te,xshift=16mm] (final) {refit on train+val,\\ONE test evaluation};
+\draw[arr] (raw)--(clean); \draw[arr] (clean)--(split); \draw[arr] (split)--(tr); \draw[arr] (split)--(va); \draw[arr] (split)--(te);
+\draw[arr] (tr)--(fit); \draw[arr] (fit)--(sel); \draw[arr] (va)--(sel); \draw[arr] (sel)--(freeze); \draw[arr] (freeze)|-(final); \draw[arr] (te)--(final);
+\draw[arr] (tr.north)|-([yshift=3mm]fit.north)-|(cv.north);
+\end{tikzpicture}
+\caption{Experimental protocol. Every fitted statistic flows from TRAIN only; the test set is used once.}\label{fig:protocol}
+\end{figure}
+\clearpage
+\section*{Question 2: Classification and error analysis}
+\addcontentsline{toc}{section}{Question 2}
+\begin{table}[!htbp]\centering\small
+\caption{Q2c: finalized Q2 candidates on the VALIDATION set (class 0 = $\le$50K, class 1 = $>$50K).}\label{tab:q2}
+\wtab{q2_final}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{q2_confusion.pdf}\\
+\includegraphics[width=.75\linewidth]{q2_roc_pr.pdf}
+\caption{Q2c: validation confusion matrices, ROC and precision--recall curves.}\label{fig:q2}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q2d: controlled imbalance interventions (validation). Oversampling duplicates positive \emph{training} rows only; the validation set is untouched.}\label{tab:imb}
+\wtab{q2_imb}
+\end{table}
+
+\begin{table}[!htbp]\centering\scriptsize
+\caption{Q2e: misclassified validation examples ($k$-NN; P($>$50K) = fraction of positive neighbours).}\label{tab:errs}
+\resizebox{\linewidth}{!}{\tab{q2_errors}}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q2e: profile of validation outcome groups ($k$-NN). Columns are means or shares.}\label{tab:profile}
+\tab{q2_profile}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q2b: Logistic Regression grid (validation).}\label{tab:lrtune}\resizebox{\linewidth}{!}{\tab{q2_tune_lr}}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q2b: $k$-NN grid, validation macro-F1.}\label{tab:knntune}\resizebox{\linewidth}{!}{\tab{q2_tune_knn}}
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q2b: CategoricalNB grid ($\alpha$ $\times$ number of quantile bins), validation macro-F1.}\label{tab:nbtune}
+\tab{q2_tune_nb}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.5\linewidth]{q2_threshold.pdf}
+\caption{Q2d: effect of the decision threshold (unweighted LR, validation).}\label{fig:thr}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q2d: $k$-NN by marital status (validation).}\label{tab:subgroup}\resizebox{\linewidth}{!}{\tab{q2_subgroup}}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q2c: confusion counts (validation).}\resizebox{.8\linewidth}{!}{\tab{q2_confusion}}
+\end{minipage}
+\end{table}
+\clearpage
+\section*{Question 3: Regression and regularisation}
+\addcontentsline{toc}{section}{Question 3}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.55\linewidth]{q3_target.pdf}\hfill
+\includegraphics[width=.40\linewidth]{q3_corr.pdf}
+\caption{Q3a: target distribution (note the spike at the 500k cap), the strongest predictor, and training-set correlations.}\label{fig:q3a}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q3b/d/e: regression models (all errors in thousands of USD). CV = 5-fold CV inside TRAIN; ``val'' = validation partition.}\label{tab:q3}
+\wtab{q3_models}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{q3_complexity.pdf}
+\caption{Q3c: complexity curves (polynomial degree, tree depth) and learning curves.}\label{fig:q3c}
+\end{figure}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{q3_regularisation.pdf}
+\caption{Q3d: CV error versus $\alpha$, and Ridge/Lasso coefficient paths (thick lines: the four collinear count variables).}\label{fig:reg}
+\end{figure}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.78\linewidth]{q3_residuals.pdf}
+\caption{Q3e: predicted vs actual and residuals vs predicted (validation) for Ridge and the selected Random Forest.}\label{fig:resid}
+\end{figure}
+
+\begin{table}[!htbp]\centering\scriptsize
+\caption{Q3e: the eight largest absolute validation residuals of the Random Forest (k USD; income in 10k USD).}\label{tab:bigres}
+\resizebox{\linewidth}{!}{\tab{q3_resid}}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q3c: polynomial degree (RMSE, k USD).}\label{tab:poly}
+\tab{q3_poly}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.44\linewidth}\centering
+\caption{Q3d: coefficients (k USD per SD of the feature).}\label{tab:coef}\resizebox{\linewidth}{!}{\tab{q3_coef}}
+\end{minipage}\hfill
+\begin{minipage}{.53\linewidth}\centering
+\caption{Q3d: bootstrap (50 resamples of TRAIN) mean and SD of selected coefficients (k USD).}\label{tab:coefboot}\resizebox{\linewidth}{!}{\tab{q3_coefboot}}
+\vspace{2mm}
+\caption{Q3: one-time TEST evaluation of the frozen regression models (after all selection was done by CV).}\label{tab:q3test}\resizebox{.9\linewidth}{!}{\tab{q3_test}}
+\end{minipage}
+\end{table}
+\clearpage
+\section*{Question 4: Trees and ensembles}
+\addcontentsline{toc}{section}{Question 4}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{q4_small_tree.pdf}
+\caption{Q4b: a depth-3 tree for interpretation (fitted on TRAIN; validation macro-F1 0.761).}\label{fig:tree}
+\end{figure}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.95\linewidth]{q4_rf.pdf}
+\caption{Q4c: random forest validation macro-F1 versus number of trees, and train vs validation by depth.}\label{fig:rf}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.48\linewidth}\centering
+\caption{RF, 200 trees.}\label{tab:rf}\resizebox{\linewidth}{!}{\tab{q4_rf}}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\caption{Tree correlation vs max\_features (60 unrestricted trees).}\label{tab:rfcorr}\resizebox{\linewidth}{!}{\tab{q4_rfcorr}}
+\end{minipage}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.95\linewidth]{q4_boosting.pdf}
+\caption{Q4d: training (dotted) and validation (solid) macro-F1 against the number of boosting stages.}\label{fig:boost}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q4e: tree models and the strongest Q2 model ($k$-NN) on VALIDATION; fit time on 29{,}274 rows, prediction time for 9{,}758 rows.}\label{tab:q4}
+\wtab{q4_cmp}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.95\linewidth]{q4_importance.pdf}
+\caption{Q4e: normalised impurity importance (train) vs permutation importance (validation).}\label{fig:imp}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q4b: depth effect (min\_samples\_leaf=5, no pruning).}\resizebox{\linewidth}{!}{\tab{q4_depth}}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q4d: boosting validation macro-F1 by stages.}\resizebox{\linewidth}{!}{\tab{q4_boost}}
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q4e: aggregated importances.}\resizebox{\linewidth}{!}{\tab{q4_imp}}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q4e: RF with two injected noise columns.}\label{tab:impnoise}\resizebox{\linewidth}{!}{\tab{q4_impnoise}}
+\vspace{2mm}
+\caption{Q4e: grouped permutation (GB, validation).}\label{tab:impgroup}\resizebox{\linewidth}{!}{\tab{q4_impgroup}}
+\end{minipage}
+\end{table}
+\clearpage
+\section*{Question 5: Robustness and model selection}
+\addcontentsline{toc}{section}{Question 5}
+\begin{table}[!htbp]\centering\small
+\caption{Q5a: 5-fold CV on TRAIN, mean $\pm$ SD across folds.}\label{tab:cv}
+\tab{q5_cv}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{q5_robustness.pdf}
+\caption{Q5b: validation macro-F1 against corruption severity (mean $\pm$ SD over 3 noise draws). Middle: same noise with capital-gain/loss left clean (diagnostic ablation).}\label{fig:rob}
+\end{figure}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q5b: validation macro-F1 under additive numeric noise (mean of 3 draws).}\label{tab:rob}
+\tab{rob_noise}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q5c: paired bootstrap of the validation macro-F1 difference.}\label{tab:boot}
+\resizebox{\linewidth}{!}{\tab{q5_boot}}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q5d: multi-criteria selection table (main weights), sorted by weighted score.}\label{tab:mc}
+\resizebox{\linewidth}{!}{\tab{q5_mc}}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.55\linewidth}\centering
+\caption{Q5d: sensitivity to the weighting scheme.}\label{tab:sens}\resizebox{\linewidth}{!}{\tab{q5_sens}}
+\end{minipage}\hfill
+\begin{minipage}{.42\linewidth}\centering
+\caption{Win share over 5{,}000 random weight vectors.}\label{tab:win}\resizebox{\linewidth}{!}{\tab{q5_win}}
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q5e: single final evaluation on the untouched TEST set. $\star$ = selected model.}\label{tab:test}
+\tab{q5_test}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\caption{Q5: frozen candidates and their hyper-parameters.}\label{tab:cand}
+\resizebox{\linewidth}{!}{\tab{q5_cand}}
+\end{table}
+
+\begin{table}[!htbp]\centering\small
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q5b ablation: noise with capital columns clean.}\label{tab:robnocap}\resizebox{\linewidth}{!}{\tab{rob_nocap}}
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\caption{Q5b: MCAR missing-feature rate.}\label{tab:robmiss}\resizebox{\linewidth}{!}{\tab{rob_miss}}
+\end{minipage}
+\end{table}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.55\linewidth]{q5_bootstrap.pdf}
+\caption{Q5c: bootstrap distributions of the paired macro-F1 differences.}
+\end{figure}
+\clearpage
+\end{document}
