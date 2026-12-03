@@ -1,0 +1,13 @@
+\begin{tabular}{llrrr}
+\toprule
+model & family & Macro-F1 (CV) & Accuracy (CV) & ROC-AUC (CV) \\
+\midrule
+LogReg & linear & 0.775 $\pm$ 0.003 & 0.846 $\pm$ 0.002 & 0.900 $\pm$ 0.002 \\
+CategoricalNB & probabilistic & 0.774 $\pm$ 0.002 & 0.817 $\pm$ 0.003 & 0.900 $\pm$ 0.002 \\
+kNN & instance-based & 0.774 $\pm$ 0.007 & 0.845 $\pm$ 0.004 & 0.900 $\pm$ 0.003 \\
+DecisionTree & tree & 0.794 $\pm$ 0.006 & 0.859 $\pm$ 0.003 & 0.907 $\pm$ 0.006 \\
+RandomForest & ensemble (bagging) & 0.798 $\pm$ 0.005 & 0.865 $\pm$ 0.003 & 0.919 $\pm$ 0.003 \\
+AdaBoost & ensemble (boosting) & 0.789 $\pm$ 0.004 & 0.859 $\pm$ 0.002 & 0.914 $\pm$ 0.002 \\
+GradBoost & ensemble (boosting) & 0.815 $\pm$ 0.006 & 0.873 $\pm$ 0.004 & 0.928 $\pm$ 0.003 \\
+\bottomrule
+\end{tabular}

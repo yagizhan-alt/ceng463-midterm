@@ -1,0 +1,6 @@
+model,params
+Dummy,{}
+LogReg,"{'C': 1, 'class_weight': None}"
+CategoricalNB,"{'alpha': 0.5, 'n_bins': 30}"
+GaussianNB,{'var_smoothing': 0.01}
+kNN,"{'n_neighbors': 151, 'weights': 'uniform', 'p': 1}"

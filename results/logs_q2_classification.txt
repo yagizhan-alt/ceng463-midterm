@@ -1,0 +1,134 @@
+Dummy {} val macroF1=0.4320
+LogReg {'C': 0.001, 'class_weight': None} val macroF1=0.7429
+LogReg {'C': 0.001, 'class_weight': 'balanced'} val macroF1=0.7605
+LogReg {'C': 0.01, 'class_weight': None} val macroF1=0.7709
+LogReg {'C': 0.01, 'class_weight': 'balanced'} val macroF1=0.7669
+LogReg {'C': 0.1, 'class_weight': None} val macroF1=0.7762
+LogReg {'C': 0.1, 'class_weight': 'balanced'} val macroF1=0.7706
+LogReg {'C': 1, 'class_weight': None} val macroF1=0.7780
+LogReg {'C': 1, 'class_weight': 'balanced'} val macroF1=0.7706
+LogReg {'C': 10, 'class_weight': None} val macroF1=0.7775
+LogReg {'C': 10, 'class_weight': 'balanced'} val macroF1=0.7709
+LogReg {'C': 100, 'class_weight': None} val macroF1=0.7774
+LogReg {'C': 100, 'class_weight': 'balanced'} val macroF1=0.7704
+CategoricalNB {'alpha': 0.001, 'n_bins': 3} val macroF1=0.7495
+CategoricalNB {'alpha': 0.001, 'n_bins': 5} val macroF1=0.7561
+CategoricalNB {'alpha': 0.001, 'n_bins': 10} val macroF1=0.7555
+CategoricalNB {'alpha': 0.001, 'n_bins': 20} val macroF1=0.7723
+CategoricalNB {'alpha': 0.001, 'n_bins': 30} val macroF1=0.7797
+CategoricalNB {'alpha': 0.001, 'n_bins': 50} val macroF1=0.7788
+CategoricalNB {'alpha': 0.01, 'n_bins': 3} val macroF1=0.7495
+CategoricalNB {'alpha': 0.01, 'n_bins': 5} val macroF1=0.7561
+CategoricalNB {'alpha': 0.01, 'n_bins': 10} val macroF1=0.7555
+CategoricalNB {'alpha': 0.01, 'n_bins': 20} val macroF1=0.7725
+CategoricalNB {'alpha': 0.01, 'n_bins': 30} val macroF1=0.7797
+CategoricalNB {'alpha': 0.01, 'n_bins': 50} val macroF1=0.7788
+CategoricalNB {'alpha': 0.1, 'n_bins': 3} val macroF1=0.7495
+CategoricalNB {'alpha': 0.1, 'n_bins': 5} val macroF1=0.7561
+CategoricalNB {'alpha': 0.1, 'n_bins': 10} val macroF1=0.7552
+CategoricalNB {'alpha': 0.1, 'n_bins': 20} val macroF1=0.7722
+CategoricalNB {'alpha': 0.1, 'n_bins': 30} val macroF1=0.7797
+CategoricalNB {'alpha': 0.1, 'n_bins': 50} val macroF1=0.7789
+CategoricalNB {'alpha': 0.5, 'n_bins': 3} val macroF1=0.7493
+CategoricalNB {'alpha': 0.5, 'n_bins': 5} val macroF1=0.7561
+CategoricalNB {'alpha': 0.5, 'n_bins': 10} val macroF1=0.7549
+CategoricalNB {'alpha': 0.5, 'n_bins': 20} val macroF1=0.7724
+CategoricalNB {'alpha': 0.5, 'n_bins': 30} val macroF1=0.7802
+CategoricalNB {'alpha': 0.5, 'n_bins': 50} val macroF1=0.7790
+CategoricalNB {'alpha': 1, 'n_bins': 3} val macroF1=0.7490
+CategoricalNB {'alpha': 1, 'n_bins': 5} val macroF1=0.7559
+CategoricalNB {'alpha': 1, 'n_bins': 10} val macroF1=0.7548
+CategoricalNB {'alpha': 1, 'n_bins': 20} val macroF1=0.7724
+CategoricalNB {'alpha': 1, 'n_bins': 30} val macroF1=0.7801
+CategoricalNB {'alpha': 1, 'n_bins': 50} val macroF1=0.7790
+CategoricalNB {'alpha': 5, 'n_bins': 3} val macroF1=0.7485
+CategoricalNB {'alpha': 5, 'n_bins': 5} val macroF1=0.7555
+CategoricalNB {'alpha': 5, 'n_bins': 10} val macroF1=0.7538
+CategoricalNB {'alpha': 5, 'n_bins': 20} val macroF1=0.7717
+CategoricalNB {'alpha': 5, 'n_bins': 30} val macroF1=0.7792
+CategoricalNB {'alpha': 5, 'n_bins': 50} val macroF1=0.7795
+GaussianNB {'var_smoothing': 1e-09} val macroF1=0.6251
+GaussianNB {'var_smoothing': 1e-06} val macroF1=0.6450
+GaussianNB {'var_smoothing': 0.001} val macroF1=0.7057
+GaussianNB {'var_smoothing': 0.01} val macroF1=0.7293
+GaussianNB {'var_smoothing': 0.1} val macroF1=0.7188
+GaussianNB {'var_smoothing': 1.0} val macroF1=0.6999
+kNN {'n_neighbors': 1, 'weights': 'uniform', 'p': 1} val macroF1=0.7288
+kNN {'n_neighbors': 1, 'weights': 'uniform', 'p': 2} val macroF1=0.7266
+kNN {'n_neighbors': 1, 'weights': 'distance', 'p': 1} val macroF1=0.7288
+kNN {'n_neighbors': 1, 'weights': 'distance', 'p': 2} val macroF1=0.7266
+kNN {'n_neighbors': 5, 'weights': 'uniform', 'p': 1} val macroF1=0.7650
+kNN {'n_neighbors': 5, 'weights': 'uniform', 'p': 2} val macroF1=0.7633
+kNN {'n_neighbors': 5, 'weights': 'distance', 'p': 1} val macroF1=0.7534
+kNN {'n_neighbors': 5, 'weights': 'distance', 'p': 2} val macroF1=0.7502
+kNN {'n_neighbors': 15, 'weights': 'uniform', 'p': 1} val macroF1=0.7794
+kNN {'n_neighbors': 15, 'weights': 'uniform', 'p': 2} val macroF1=0.7781
+kNN {'n_neighbors': 15, 'weights': 'distance', 'p': 1} val macroF1=0.7671
+kNN {'n_neighbors': 15, 'weights': 'distance', 'p': 2} val macroF1=0.7641
+kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 1} val macroF1=0.7829
+kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 2} val macroF1=0.7838
+kNN {'n_neighbors': 31, 'weights': 'distance', 'p': 1} val macroF1=0.7670
+kNN {'n_neighbors': 31, 'weights': 'distance', 'p': 2} val macroF1=0.7715
+kNN {'n_neighbors': 51, 'weights': 'uniform', 'p': 1} val macroF1=0.7835
+kNN {'n_neighbors': 51, 'weights': 'uniform', 'p': 2} val macroF1=0.7830
+kNN {'n_neighbors': 51, 'weights': 'distance', 'p': 1} val macroF1=0.7696
+kNN {'n_neighbors': 51, 'weights': 'distance', 'p': 2} val macroF1=0.7705
+kNN {'n_neighbors': 101, 'weights': 'uniform', 'p': 1} val macroF1=0.7822
+kNN {'n_neighbors': 101, 'weights': 'uniform', 'p': 2} val macroF1=0.7840
+kNN {'n_neighbors': 101, 'weights': 'distance', 'p': 1} val macroF1=0.7732
+kNN {'n_neighbors': 101, 'weights': 'distance', 'p': 2} val macroF1=0.7711
+kNN {'n_neighbors': 151, 'weights': 'uniform', 'p': 1} val macroF1=0.7853
+kNN {'n_neighbors': 151, 'weights': 'uniform', 'p': 2} val macroF1=0.7817
+kNN {'n_neighbors': 151, 'weights': 'distance', 'p': 1} val macroF1=0.7749
+kNN {'n_neighbors': 151, 'weights': 'distance', 'p': 2} val macroF1=0.7722
+kNN {'n_neighbors': 201, 'weights': 'uniform', 'p': 1} val macroF1=0.7808
+kNN {'n_neighbors': 201, 'weights': 'uniform', 'p': 2} val macroF1=0.7795
+kNN {'n_neighbors': 201, 'weights': 'distance', 'p': 1} val macroF1=0.7732
+kNN {'n_neighbors': 201, 'weights': 'distance', 'p': 2} val macroF1=0.7718
+kNN {'n_neighbors': 301, 'weights': 'uniform', 'p': 1} val macroF1=0.7775
+kNN {'n_neighbors': 301, 'weights': 'uniform', 'p': 2} val macroF1=0.7778
+kNN {'n_neighbors': 301, 'weights': 'distance', 'p': 1} val macroF1=0.7711
+kNN {'n_neighbors': 301, 'weights': 'distance', 'p': 2} val macroF1=0.7712
+           model                                              params  accuracy  macro_f1  precision_0  recall_0      f1_0  precision_1  recall_1      f1_1   roc_auc    pr_auc    tn    fp    fn    tp
+0          Dummy                                                  {}  0.760607  0.432014     0.760607  1.000000  0.864028     0.000000  0.000000  0.000000       NaN       NaN  7422     0  2336     0
+1         LogReg                      {'C': 1, 'class_weight': None}  0.848432  0.778048     0.879453  0.927917  0.903035     0.722366  0.595890  0.653061  0.902270  0.739849  6887   535   944  1392
+2  CategoricalNB                        {'alpha': 0.5, 'n_bins': 30}  0.821992  0.780199     0.931270  0.827001  0.876044     0.594569  0.806079  0.684354  0.903902  0.758617  6138  1284   453  1883
+3     GaussianNB                             {'var_smoothing': 0.01}  0.761734  0.729315     0.946088  0.728240  0.822992     0.501360  0.868151  0.635637  0.880886  0.698615  5405  2017   308  2028
+4            kNN  {'n_neighbors': 151, 'weights': 'uniform', 'p': 1}  0.851814  0.785274     0.884655  0.925896  0.904806     0.723618  0.616438  0.665742  0.903600  0.752432  6872   550   896  1440
+                            intervention  accuracy  macro_f1  precision_0  recall_0      f1_0  precision_1  recall_1      f1_1   roc_auc    pr_auc    tn    fp   fn    tp
+0                       LR, no weighting  0.848432  0.778048     0.879453  0.927917  0.903035     0.722366  0.595890  0.653061  0.902270  0.739849  6887   535  944  1392
+1              LR, class_weight=balanced  0.807543  0.770552     0.943236  0.794799  0.862679     0.565354  0.848031  0.678425  0.902232  0.737116  5899  1523  355  1981
+2   LR, random oversampling (train only)  0.807133  0.770153     0.943200  0.794260  0.862346     0.564709  0.848031  0.677960  0.901868  0.735265  5895  1527  355  1981
+3                     kNN, no resampling  0.851814  0.785274     0.884655  0.925896  0.904806     0.723618  0.616438  0.665742  0.903600  0.752432  6872   550  896  1440
+4  kNN, random oversampling (train only)  0.790326  0.756993     0.951765  0.763002  0.846994     0.538078  0.877140  0.666992  0.902472  0.746373  5663  1759  287  2049
+  group       n  married_civ  edu_num_mean   age_mean  hours_mean  capgain>0  occ_missing    female
+0    TP  1440.0     0.958333     12.415972  44.920833   46.229167   0.310417     0.007639  0.100694
+1    FN   896.0     0.690848     10.299107  43.854911   43.581473   0.071429     0.044643  0.196429
+2    TN  6872.0     0.278376      9.474825  36.372381   38.481956   0.030704     0.067811  0.419529
+3    FP   550.0     0.976364     11.634545  43.525455   44.832727   0.170909     0.009091  0.090909
+          marital-status     n  pos_rate       acc  recall_pos
+0               Divorced  1351  0.100666  0.917098    0.213235
+1      Married-AF-spouse    10  0.300000  0.800000    0.333333
+2     Married-civ-spouse  4449  0.449314  0.740166    0.690345
+3  Married-spouse-absent   120  0.050000  0.941667    0.333333
+4          Never-married  3219  0.047220  0.958372    0.131579
+5              Separated   307  0.042345  0.964169    0.230769
+6                Widowed   302  0.089404  0.920530    0.185185
+{'best_threshold_val': 0.37999999999999995, 'best_threshold_macro_f1': 0.7898322088679757, 'acc_dummy': 0.760606681697069, 'error_candidate': 'kNN'}
+                 kind  age         workclass  education-num      marital-status        occupation   relationship     sex  capital-gain  capital-loss  hours-per-week     p_pos
+46379  FN (confident)   23           Private              9       Never-married             Sales      Own-child  Female          8614             0              15  0.000000
+23258  FN (confident)   22           Private             10       Never-married     Other-service      Own-child    Male             0             0              32  0.000000
+38775  FN (confident)   32           Private              9            Divorced      Adm-clerical  Not-in-family  Female             0             0              38  0.000000
+12526  FN (confident)   39           Private              9       Never-married      Adm-clerical      Own-child  Female             0             0              40  0.000000
+38482  FN (confident)   20           Private              8       Never-married     Other-service      Own-child    Male             0             0              35  0.000000
+43666  FN (confident)   28           Private              9       Never-married  Transport-moving      Own-child    Male             0             0              45  0.006623
+37391  FP (confident)   49           Private             13  Married-civ-spouse    Prof-specialty        Husband    Male             0          1672              45  0.953642
+36108  FP (confident)   47           Private             13  Married-civ-spouse   Exec-managerial        Husband    Male             0             0              50  0.940397
+10486  FP (confident)   52       Federal-gov             14  Married-civ-spouse   Exec-managerial        Husband    Male          5013             0              40  0.933775
+12597  FP (confident)   48           Private             13  Married-civ-spouse   Exec-managerial        Husband    Male          5013             0              45  0.933775
+25333  FP (confident)   46           Private             13  Married-civ-spouse   Exec-managerial        Husband    Male             0             0              51  0.933775
+17117  FP (confident)   45           Private             14  Married-civ-spouse   Exec-managerial        Husband    Male          4386             0              40  0.927152
+19589      borderline   54           Private             10  Married-civ-spouse    Prof-specialty           Wife  Female             0             0              40  0.503311
+48089      borderline   30           Private             13  Married-civ-spouse             Sales        Husband    Male             0             0              40  0.496689
+36942      borderline   62  Self-emp-not-inc             13  Married-civ-spouse             Sales        Husband    Male             0             0              40  0.496689
+10963      borderline   51  Self-emp-not-inc             13  Married-civ-spouse   Exec-managerial        Husband    Male             0             0              25  0.503311

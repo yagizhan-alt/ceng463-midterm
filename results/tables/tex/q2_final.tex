@@ -1,0 +1,11 @@
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+model & best hyper-parameters & Acc & Macro-F1 & P$_0$ & R$_0$ & F1$_0$ & P$_1$ & R$_1$ & F1$_1$ & ROC-AUC & PR-AUC \\
+\midrule
+Dummy & most\_frequent & 0.761 & 0.432 & 0.761 & 1.000 & 0.864 & 0.000 & 0.000 & 0.000 & -- & -- \\
+LogReg & C=1, class\_weight=None & 0.848 & 0.778 & 0.879 & 0.928 & 0.903 & 0.722 & 0.596 & 0.653 & 0.902 & 0.740 \\
+CategoricalNB & alpha=0.5, n\_bins=30 & 0.822 & 0.780 & 0.931 & 0.827 & 0.876 & 0.595 & 0.806 & 0.684 & 0.904 & 0.759 \\
+GaussianNB & var\_smoothing=0.01 & 0.762 & 0.729 & 0.946 & 0.728 & 0.823 & 0.501 & 0.868 & 0.636 & 0.881 & 0.699 \\
+kNN & n\_neighbors=151, weights=uniform, p=1 & 0.852 & 0.785 & 0.885 & 0.926 & 0.905 & 0.724 & 0.616 & 0.666 & 0.904 & 0.752 \\
+\bottomrule
+\end{tabular}

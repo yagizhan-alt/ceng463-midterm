@@ -1,0 +1,13 @@
+\begin{tabular}{lll}
+\toprule
+model & family & frozen\_params \\
+\midrule
+LogReg & linear & \{'C': 1, 'class\_weight': None\} \\
+CategoricalNB & probabilistic & \{'alpha': 0.5, 'n\_bins': 30\} \\
+kNN & instance-based & \{'n\_neighbors': 151, 'weights': 'uniform', 'p': 1\} \\
+DecisionTree & tree & \{'criterion': 'gini', 'max\_depth': None, 'min\_samples\_leaf': 5, 'ccp\_alpha': 0.0001\} \\
+RandomForest & ensemble (bagging) & \{'n\_estimators': 400, 'max\_depth': 16, 'max\_features': 0.3\} \\
+AdaBoost & ensemble (boosting) & \{'learning\_rate': 1.0, 'n\_estimators': 565\} \\
+GradBoost & ensemble (boosting) & \{'learning\_rate': 0.3, 'n\_estimators': 194\} \\
+\bottomrule
+\end{tabular}

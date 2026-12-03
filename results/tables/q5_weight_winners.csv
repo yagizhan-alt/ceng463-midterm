@@ -1,0 +1,6 @@
+model,uniform_random_weights,perturbed_main_weights(+-30%)
+CategoricalNB,0.3132,0.1596
+DecisionTree,0.3924,0.512
+GradBoost,0.099,0.3276
+LogReg,0.134,0.0
+kNN,0.0614,0.0008

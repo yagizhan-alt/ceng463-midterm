@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+model & Acc & Macro-F1 & F1$_1$ & Recall$_1$ & ROC-AUC & PR-AUC & fit (s) & predict val (s) \\
+\midrule
+DecisionTree & 0.862 & 0.796 & 0.679 & 0.610 & 0.909 & 0.788 & 0.23 & 0.013 \\
+RandomForest & 0.869 & 0.802 & 0.688 & 0.604 & 0.920 & 0.815 & 2.69 & 0.175 \\
+AdaBoost & 0.860 & 0.792 & 0.672 & 0.600 & 0.916 & 0.799 & 11.04 & 0.454 \\
+GradBoost & 0.876 & 0.819 & 0.718 & 0.661 & 0.930 & 0.826 & 8.65 & 0.041 \\
+kNN (Q2 ref.) & 0.852 & 0.785 & 0.666 & 0.616 & 0.904 & 0.752 & 0.12 & 2.904 \\
+\bottomrule
+\end{tabular}

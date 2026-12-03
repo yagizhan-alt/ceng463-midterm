@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+intervention & Acc & Macro-F1 & Recall$_0$ & Recall$_1$ & Prec$_1$ & F1$_1$ & FN & FP \\
+\midrule
+LR, no weighting & 0.848 & 0.778 & 0.928 & 0.596 & 0.722 & 0.653 & 944 & 535 \\
+LR, class\_weight=balanced & 0.808 & 0.771 & 0.795 & 0.848 & 0.565 & 0.678 & 355 & 1,523 \\
+LR, random oversampling (train only) & 0.807 & 0.770 & 0.794 & 0.848 & 0.565 & 0.678 & 355 & 1,527 \\
+kNN, no resampling & 0.852 & 0.785 & 0.926 & 0.616 & 0.724 & 0.666 & 896 & 550 \\
+kNN, random oversampling (train only) & 0.790 & 0.757 & 0.763 & 0.877 & 0.538 & 0.667 & 287 & 1,759 \\
+\bottomrule
+\end{tabular}

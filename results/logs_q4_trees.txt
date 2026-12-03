@@ -1,0 +1,62 @@
+  criterion  best_val  mean_val  best_train
+0   entropy  0.793083  0.778217    0.969106
+1      gini  0.795796  0.778258    0.969106
+criterion               gini
+max_depth                  0
+min_samples_leaf           5
+ccp_alpha             0.0001
+train_macro_f1      0.813813
+val_macro_f1        0.795796
+n_leaves                 128
+Name: 125, dtype: object
+{'n_estimators': 400, 'max_depth': 16, 'max_features': 0.3}
+  max_features  mean_pairwise_corr  single_tree_val_macro_f1  forest_val_macro_f1
+0            1            0.543331                  0.728308             0.772297
+1         sqrt            0.567721                  0.740416             0.784437
+2          0.3            0.587269                  0.747172             0.784936
+3          0.6            0.595978                  0.748546             0.784720
+4          1.0            0.602980                  0.749257             0.782981
+{'AdaBoost': {'learning_rate': 1.0, 'n_estimators': 565, 'val_macro_f1_at_best': 0.7916315254489947}, 'GradBoost': {'learning_rate': 0.3, 'n_estimators': 194, 'val_macro_f1_at_best': 0.8191243039490621}}
+           model      fit_s  predict_val_s  accuracy  macro_f1  precision_0  recall_0      f1_0  precision_1  recall_1      f1_1   roc_auc    pr_auc    tn   fp   fn    tp
+0   DecisionTree   0.233062       0.012989  0.862164  0.795796     0.884669  0.941525  0.912212     0.766541  0.610017  0.679380  0.908684  0.787585  6988  434  911  1425
+1   RandomForest   2.685222       0.174986  0.868621  0.802291     0.884326  0.951765  0.916807     0.797740  0.604452  0.687774  0.919785  0.814579  7064  358  924  1412
+2       AdaBoost  11.042852       0.454390  0.860012  0.791632     0.882034  0.941929  0.910998     0.764738  0.599743  0.672265  0.915864  0.798853  6991  431  935  1401
+3      GradBoost   8.651917       0.041023  0.875692  0.819124     0.898370  0.943277  0.920276     0.785751  0.660959  0.717973  0.930031  0.825626  7001  421  792  1544
+4  kNN (Q2 ref.)   0.119820       2.904048  0.851814  0.785274     0.884655  0.925896  0.904806     0.723618  0.616438  0.665742  0.903600  0.752432  6872  550  896  1440
+           model         feature  impurity_importance  perm_importance_mean  perm_importance_std
+0   RandomForest             age             0.098367              0.033616             0.003428
+1   RandomForest   education-num             0.154090              0.056047             0.003597
+2   RandomForest    capital-gain             0.165823              0.058484             0.001352
+3   RandomForest    capital-loss             0.051609              0.016672             0.001707
+4   RandomForest  hours-per-week             0.069052              0.015413             0.002178
+5   RandomForest       workclass             0.035288              0.006527             0.001336
+6   RandomForest  marital-status             0.194646              0.073791             0.003040
+7   RandomForest      occupation             0.080602              0.026275             0.003110
+8   RandomForest    relationship             0.103973              0.014664             0.001234
+9   RandomForest            race             0.012562              0.000378             0.001061
+10  RandomForest             sex             0.012205              0.000794             0.000640
+11  RandomForest  native-country             0.021782              0.000478             0.000776
+12     GradBoost             age             0.054328              0.035691             0.003026
+13     GradBoost   education-num             0.189116              0.044867             0.003733
+14     GradBoost    capital-gain             0.200786              0.069332             0.001672
+15     GradBoost    capital-loss             0.064120              0.021866             0.001047
+16     GradBoost  hours-per-week             0.048185              0.011828             0.001311
+17     GradBoost       workclass             0.011343              0.005844             0.000917
+18     GradBoost  marital-status             0.366430              0.089860             0.003272
+19     GradBoost      occupation             0.043315              0.030167             0.002424
+20     GradBoost    relationship             0.009561              0.010874             0.001645
+21     GradBoost            race             0.002275              0.000256             0.001052
+22     GradBoost             sex             0.002226              0.004597             0.001365
+23     GradBoost  native-country             0.008316              0.003502             0.001220
+          feature  impurity_importance  impurity_rank_of_83  perm_importance_val
+0      noise_cont             0.113269                    2             0.003092
+1        noise_id             0.112423                    3             0.006260
+2             age             0.117178                    1             0.033430
+3   education-num             0.104090                    4             0.050200
+4  hours-per-week             0.072342                    7             0.020339
+                      permuted_columns  macro_f1_drop       std
+0                         relationship       0.011066  0.000876
+1                       marital-status       0.089645  0.004763
+2                                  sex       0.005151  0.000815
+3        relationship + marital-status       0.095295  0.004351
+4  relationship + marital-status + sex       0.103356  0.003690

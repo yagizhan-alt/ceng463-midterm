@@ -1,0 +1,105 @@
+            column         type  missing  missing_pct  unique             range_or_mode  extreme_3IQR             note
+0              age      numeric        0     0.000000      74                  [17, 90]           0.0         zeros=0%
+1        workclass  categorical     2799     5.730724       8             Private (69%)           NaN   levels<0.1%: 2
+2           fnlwgt      numeric        0     0.000000   28523       [12285, 1.4904e+06]         223.0         zeros=0%
+3        education  categorical        0     0.000000      16             HS-grad (32%)           NaN   levels<0.1%: 0
+4    education-num      numeric        0     0.000000      16                   [1, 16]           0.0         zeros=0%
+5   marital-status  categorical        0     0.000000       7  Married-civ-spouse (46%)           NaN   levels<0.1%: 1
+6       occupation  categorical     2809     5.751198      14      Prof-specialty (13%)           NaN   levels<0.1%: 1
+7     relationship  categorical        0     0.000000       6             Husband (40%)           NaN   levels<0.1%: 0
+8             race  categorical        0     0.000000       5               White (86%)           NaN   levels<0.1%: 0
+9              sex  categorical        0     0.000000       2                Male (67%)           NaN   levels<0.1%: 0
+10    capital-gain      numeric        0     0.000000     123                [0, 99999]        4035.0        zeros=91%
+11    capital-loss      numeric        0     0.000000      99                 [0, 4356]        2282.0        zeros=95%
+12  hours-per-week      numeric        0     0.000000      96                   [1, 99]        6631.0         zeros=0%
+13  native-country  categorical      857     1.754637      41       United-States (90%)           NaN  levels<0.1%: 15
+14          income  categorical        0     0.000000       2               <=50K (76%)           NaN   levels<0.1%: 0
+       n    sampling  mean_abs_dev_train_pp  mean_abs_dev_val_pp  mean_abs_dev_test_pp  max_abs_dev_test_pp  p95_abs_dev_test_pp
+0  48790      random               0.128362             0.312962              0.306411             1.207215             0.777003
+1  48790  stratified               0.001366             0.002050              0.002050             0.002050             0.002050
+2   2000      random               0.608833             1.562500              1.413000             7.250000             3.500000
+3   2000  stratified               0.000000             0.000000              0.000000             0.000000             0.000000
+4    300      random               1.614889             3.749333              4.070000            13.666667             9.666667
+5    300  stratified               0.222222             0.333333              0.333333             0.333333             0.333333
+           variant  cv_valid_mean  cv_valid_std  cv_invalid_mean  cv_invalid_std  heldout_val_mean  heldout_val_std
+0       noise_only       0.501027      0.043059         0.819125        0.015715          0.500628         0.006085
+1  real_plus_noise       0.830876      0.025020         0.902633        0.014142          0.851989         0.011429
+{
+ "raw_shape": [
+  48842,
+  15
+ ],
+ "exact_duplicates": 52,
+ "class_counts_raw": {
+  "<=50K": 37155,
+  ">50K": 11687
+ },
+ "education_to_num_one_to_one": true,
+ "capital_gain_99999": 244,
+ "hours_99": 137,
+ "age_90": 55,
+ "rows_with_any_missing": 3620,
+ "missing_workclass_and_occupation_together": 2799,
+ "workclass_never_worked": 10,
+ "relationship_by_sex": {
+  "Female": {
+   "Husband": 1,
+   "Not-in-family": 5870,
+   "Other-relative": 689,
+   "Own-child": 3376,
+   "Unmarried": 3928,
+   "Wife": 2328
+  },
+  "Male": {
+   "Husband": 19715,
+   "Not-in-family": 6713,
+   "Other-relative": 817,
+   "Own-child": 4205,
+   "Unmarried": 1197,
+   "Wife": 3
+  }
+ },
+ "pos_rate_occupation_missing": 0.09433962264150944,
+ "pos_rate_occupation_present": 0.24812634414441814,
+ "clean_shape": [
+  48790,
+  12
+ ],
+ "class_counts_clean": {
+  "0": 37109,
+  "1": 11681
+ },
+ "positive_rate": 0.23941381430621028,
+ "split_sizes": {
+  "train": 29274,
+  "val": 9758,
+  "test": 9758
+ },
+ "split_pos_rates": {
+  "train": 0.23942747830839653,
+  "val": 0.23939331830293092,
+  "test": 0.23939331830293092
+ },
+ "n_features_linear": 81,
+ "n_features_tree": 81,
+ "test_levels_unseen_in_train": {
+  "workclass": 0,
+  "marital-status": 0,
+  "occupation": 0,
+  "relationship": 0,
+  "race": 0,
+  "sex": 0,
+  "native-country": 0
+ },
+ "armed_forces_total": 15,
+ "armed_forces_in_test_min_max": [
+  0,
+  8
+ ],
+ "leak_scaling": {
+  "valid_mean": 0.9004432612661768,
+  "valid_std": 0.003580561971172521,
+  "invalid_mean": 0.9004937102005549,
+  "invalid_std": 0.003629503780843948
+ }
+}

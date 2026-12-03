@@ -1,0 +1,102 @@
+{
+  "shape": [
+    20640,
+    10
+  ],
+  "missing": {
+    "total_bedrooms": 207
+  },
+  "duplicates": 0,
+  "target_desc": {
+    "count": 20640.0,
+    "mean": 206855.81690891474,
+    "std": 115395.61587441387,
+    "min": 14999.0,
+    "25%": 119600.0,
+    "50%": 179700.0,
+    "75%": 264725.0,
+    "max": 500001.0
+  },
+  "target_skew": 0.9777632739098342,
+  "target_capped_500001": 965,
+  "age_capped_52": 1273,
+  "income_capped_15": 51,
+  "ocean_counts": {
+    "<1H OCEAN": 9136,
+    "INLAND": 6551,
+    "NEAR OCEAN": 2658,
+    "NEAR BAY": 2290,
+    "ISLAND": 5
+  },
+  "split_sizes": {
+    "train": 12384,
+    "val": 4128,
+    "test": 4128
+  },
+  "high_corr_pairs": [
+    [
+      "longitude",
+      "latitude",
+      -0.924
+    ],
+    [
+      "total_rooms",
+      "total_bedrooms",
+      0.93
+    ],
+    [
+      "total_rooms",
+      "population",
+      0.861
+    ],
+    [
+      "total_rooms",
+      "households",
+      0.916
+    ],
+    [
+      "total_bedrooms",
+      "population",
+      0.879
+    ],
+    [
+      "total_bedrooms",
+      "households",
+      0.978
+    ],
+    [
+      "population",
+      "households",
+      0.912
+    ]
+  ],
+  "vif": {
+    "longitude": 8.666732470900895,
+    "latitude": 8.837133181645985,
+    "housing_median_age": 1.2578744719511539,
+    "total_rooms": 11.991236136103641,
+    "total_bedrooms": 24.105392123872235,
+    "population": 6.639799844173555,
+    "households": 25.910327647243218,
+    "median_income": 1.6651011682771475
+  },
+  "lasso_zero_coefs": 4,
+  "lasso_zero_names": [
+    "ocean_proximity_<1H OCEAN",
+    "ocean_proximity_ISLAND",
+    "ocean_proximity_NEAR BAY",
+    "ocean_proximity_NEAR OCEAN"
+  ],
+  "ridge_alpha": 1.0,
+  "lasso_alpha": 398.1071705534973,
+  "l2_norm": {
+    "OLS": 198224.8177934695,
+    "Ridge": 177432.7555867307,
+    "Lasso": 126568.71740739727
+  },
+  "best_by_cv": "RandomForest",
+  "val_resid_capped_share_top50": 0.32,
+  "val_mean_resid_capped": 74606.5084074074,
+  "val_mean_resid_uncapped": -4037.353278453226,
+  "val_rmse_excluding_capped": 44997.0100410754
+}

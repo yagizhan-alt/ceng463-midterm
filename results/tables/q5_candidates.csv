@@ -1,0 +1,8 @@
+model,family,frozen_params
+LogReg,linear,"{'C': 1, 'class_weight': None}"
+CategoricalNB,probabilistic,"{'alpha': 0.5, 'n_bins': 30}"
+kNN,instance-based,"{'n_neighbors': 151, 'weights': 'uniform', 'p': 1}"
+DecisionTree,tree,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 5, 'ccp_alpha': 0.0001}"
+RandomForest,ensemble (bagging),"{'n_estimators': 400, 'max_depth': 16, 'max_features': 0.3}"
+AdaBoost,ensemble (boosting),"{'learning_rate': 1.0, 'n_estimators': 565}"
+GradBoost,ensemble (boosting),"{'learning_rate': 0.3, 'n_estimators': 194}"

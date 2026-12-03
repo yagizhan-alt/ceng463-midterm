@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+model & best\_params & cv\_RMSE & cv\_RMSE\_std & cv\_train\_RMSE & val\_MAE & val\_RMSE & val\_R2 \\
+\midrule
+Dummy (mean) & \{\} & 115527.007 & 1678.087 & 115525.399 & 90833.548 & 114982.339 & -0.000 \\
+OLS & \{\} & 68441.398 & 855.346 & 67860.155 & 49136.135 & 67742.778 & 0.653 \\
+Ridge & \{'alpha': np.float64(1.0)\} & 68437.635 & 880.683 & 67863.206 & 49129.715 & 67736.098 & 0.653 \\
+Lasso & \{'alpha': np.float64(398.1071705534973)\} & 68391.356 & 1031.956 & 68010.644 & 49244.916 & 68014.197 & 0.650 \\
+DecisionTree & \{'max\_depth': 12, 'min\_samples\_leaf': 20\} & 59519.348 & 1310.107 & 49806.128 & 38942.868 & 57662.777 & 0.749 \\
+RandomForest & \{'max\_features': 0.33, 'min\_samples\_leaf': 1\} & 50005.409 & 636.781 & 18373.774 & 32703.580 & 48978.506 & 0.819 \\
+\bottomrule
+\end{tabular}

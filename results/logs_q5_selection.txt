@@ -1,0 +1,80 @@
+{'model': 'LogReg', 'cv_macro_f1_mean': np.float64(0.7750050166277561), 'cv_macro_f1_std': np.float64(0.003273913572431432), 'cv_acc_mean': np.float64(0.8463482748590305), 'cv_acc_std': np.float64(0.0024229526137929335), 'cv_auc_mean': np.float64(0.8996798226831471), 'cv_auc_std': np.float64(0.0021501240777429126), 'fold_macro_f1': '0.779 0.778 0.771 0.773 0.773'}
+{'model': 'CategoricalNB', 'cv_macro_f1_mean': np.float64(0.773628300827905), 'cv_macro_f1_std': np.float64(0.0023240929209689325), 'cv_acc_mean': np.float64(0.8172099044293581), 'cv_acc_std': np.float64(0.002684233165910917), 'cv_auc_mean': np.float64(0.900092369387486), 'cv_auc_std': np.float64(0.0016344036907580681), 'fold_macro_f1': '0.770 0.774 0.772 0.775 0.776'}
+{'model': 'kNN', 'cv_macro_f1_mean': np.float64(0.7744854931429868), 'cv_macro_f1_std': np.float64(0.006872237908078293), 'cv_acc_mean': np.float64(0.8449818337881329), 'cv_acc_std': np.float64(0.00396336854014593), 'cv_auc_mean': np.float64(0.9000380654452391), 'cv_auc_std': np.float64(0.0030986406506123415), 'fold_macro_f1': '0.783 0.782 0.766 0.769 0.772'}
+{'model': 'DecisionTree', 'cv_macro_f1_mean': np.float64(0.7938137874987301), 'cv_macro_f1_std': np.float64(0.0062711832301775025), 'cv_acc_mean': np.float64(0.8585092882106785), 'cv_acc_std': np.float64(0.0028617049603730247), 'cv_auc_mean': np.float64(0.9065885639520799), 'cv_auc_std': np.float64(0.0056583571579765166), 'fold_macro_f1': '0.800 0.800 0.786 0.787 0.797'}
+{'model': 'RandomForest', 'cv_macro_f1_mean': np.float64(0.7976539018315613), 'cv_macro_f1_std': np.float64(0.004674365836092546), 'cv_acc_mean': np.float64(0.8646581534095965), 'cv_acc_std': np.float64(0.0034556744156504318), 'cv_auc_mean': np.float64(0.9185634560146795), 'cv_auc_std': np.float64(0.0027755604871821616), 'fold_macro_f1': '0.805 0.798 0.792 0.794 0.799'}
+{'model': 'AdaBoost', 'cv_macro_f1_mean': np.float64(0.7889808116838413), 'cv_macro_f1_std': np.float64(0.004159247263972164), 'cv_acc_mean': np.float64(0.8589533122665767), 'cv_acc_std': np.float64(0.0020495403679674493), 'cv_auc_mean': np.float64(0.9136546296140698), 'cv_auc_std': np.float64(0.00249218305463584), 'fold_macro_f1': '0.793 0.794 0.788 0.783 0.787'}
+{'model': 'GradBoost', 'cv_macro_f1_mean': np.float64(0.815456056282352), 'cv_macro_f1_std': np.float64(0.006193321922292378), 'cv_acc_mean': np.float64(0.8733688673170693), 'cv_acc_std': np.float64(0.00413227282172047), 'cv_auc_mean': np.float64(0.9277691335571561), 'cv_auc_std': np.float64(0.002689583953587718), 'fold_macro_f1': '0.824 0.820 0.806 0.812 0.815'}
+           model  cv_macro_f1_mean  cv_macro_f1_std  cv_acc_mean  cv_acc_std  cv_auc_mean  cv_auc_std                  fold_macro_f1
+0         LogReg          0.775005         0.003274     0.846348    0.002423     0.899680    0.002150  0.779 0.778 0.771 0.773 0.773
+1  CategoricalNB          0.773628         0.002324     0.817210    0.002684     0.900092    0.001634  0.770 0.774 0.772 0.775 0.776
+2            kNN          0.774485         0.006872     0.844982    0.003963     0.900038    0.003099  0.783 0.782 0.766 0.769 0.772
+3   DecisionTree          0.793814         0.006271     0.858509    0.002862     0.906589    0.005658  0.800 0.800 0.786 0.787 0.797
+4   RandomForest          0.797654         0.004674     0.864658    0.003456     0.918563    0.002776  0.805 0.798 0.792 0.794 0.799
+5       AdaBoost          0.788981         0.004159     0.858953    0.002050     0.913655    0.002492  0.793 0.794 0.788 0.783 0.787
+6      GradBoost          0.815456         0.006193     0.873369    0.004132     0.927769    0.002690  0.824 0.820 0.806 0.812 0.815
+           model  accuracy  macro_f1   roc_auc
+0         LogReg  0.848432  0.778048  0.902270
+1  CategoricalNB  0.821992  0.780199  0.903902
+2            kNN  0.851814  0.785274  0.903600
+3   DecisionTree  0.862164  0.795796  0.908684
+4   RandomForest  0.868621  0.802291  0.919785
+5       AdaBoost  0.860012  0.791632  0.915864
+6      GradBoost  0.875692  0.819124  0.930031
+           model     s=0.0     s=0.1    s=0.25     s=0.5     s=1.0     s=2.0
+0       AdaBoost  0.791632  0.789928  0.778185  0.748770  0.679754  0.626278
+1  CategoricalNB  0.780199  0.782978  0.777582  0.762834  0.727756  0.687356
+2   DecisionTree  0.795796  0.779101  0.759461  0.720457  0.653714  0.593382
+3      GradBoost  0.819124  0.740893  0.720861  0.690197  0.648494  0.600226
+4         LogReg  0.778048  0.765858  0.755626  0.742864  0.718024  0.678018
+5   RandomForest  0.802291  0.790715  0.773623  0.733491  0.652540  0.578080
+6            kNN  0.785274  0.783237  0.773152  0.761579  0.738269  0.706763
+           model     r=0.0     r=0.1     r=0.2     r=0.3     r=0.5
+0       AdaBoost  0.791632  0.775452  0.756482  0.729121  0.665470
+1  CategoricalNB  0.780199  0.763578  0.742832  0.723255  0.669342
+2   DecisionTree  0.795796  0.767554  0.735225  0.695840  0.614919
+3      GradBoost  0.819124  0.795150  0.768838  0.733008  0.650782
+4         LogReg  0.778048  0.753587  0.730282  0.706666  0.662002
+5   RandomForest  0.802291  0.776221  0.743499  0.703021  0.612825
+6            kNN  0.785274  0.773934  0.752727  0.726728  0.643788
+           model     s=0.0     s=0.1    s=0.25     s=0.5     s=1.0     s=2.0
+0       AdaBoost  0.791632  0.794033  0.787215  0.775390  0.749316  0.713762
+1  CategoricalNB  0.780199  0.783828  0.780079  0.772725  0.754093  0.720407
+2   DecisionTree  0.795796  0.793310  0.787133  0.772957  0.743257  0.705616
+3      GradBoost  0.819124  0.818957  0.811240  0.796226  0.765077  0.716092
+4         LogReg  0.778048  0.775584  0.771896  0.766935  0.754303  0.719642
+5   RandomForest  0.802291  0.799544  0.793025  0.777697  0.748705  0.713970
+6            kNN  0.785274  0.783744  0.780309  0.776464  0.764804  0.739736
+                 comparison  observed_diff  ci_low_2.5  ci_high_97.5   boot_sd  share_diff_le_0  disagreement_rate
+0  GradBoost - RandomForest       0.016834    0.010732      0.023226  0.003217              0.0           0.042939
+1        GradBoost - LogReg       0.041076    0.033693      0.048614  0.003793              0.0           0.067022
+           model  val_macro_f1  robust_mean_f1      fit_s  predict_s  interpretability_x  simplicity_x  performance  robustness  interpretability_y      cost  simplicity_y  score: main (0.40/0.20/0.15/0.15/0.10)
+0         LogReg      0.778048        0.732078   1.801765   0.039557                 1.0           1.0     0.000000    0.716802                 1.0  0.560511           1.0                                0.477437
+1  CategoricalNB      0.780199        0.747701   0.134155   0.012635                 0.8           0.7     0.052354    0.932398                 0.8  1.000000           0.7                                0.547421
+2            kNN      0.785274        0.752600   0.107798   2.803728                 0.4           0.9     0.175907    1.000000                 0.4  0.390689           0.9                                0.478966
+3   DecisionTree      0.795796        0.701223   0.235794   0.014785                 0.9           1.0     0.432072    0.291019                 0.9  0.915233           1.0                                0.603317
+4   RandomForest      0.802291        0.705690   2.926195   0.152569                 0.3           0.8     0.590182    0.352655                 0.3  0.344833           0.8                                0.483329
+5       AdaBoost      0.791632        0.724583  13.733364   0.610973                 0.5           0.7     0.330684    0.613375                 0.5  0.000000           0.7                                0.399949
+6      GradBoost      0.819124        0.680134   8.281624   0.033908                 0.3           0.7     1.000000    0.000000                 0.3  0.399333           0.7                                0.574900
+                         weighting        winner      runner_up    margin
+0  main (0.40/0.20/0.15/0.15/0.10)  DecisionTree      GradBoost  0.028417
+1                 performance only     GradBoost   RandomForest  0.409818
+2                    equal weights  DecisionTree  CategoricalNB  0.010714
+3           interpretability-heavy  DecisionTree         LogReg  0.082515
+4            deployment/cost-heavy  DecisionTree  CategoricalNB  0.018802
+5                 robustness-heavy           kNN  CategoricalNB  0.010401
+           model  uniform_random_weights  perturbed_main_weights(+-30%)
+0  CategoricalNB                  0.3132                         0.1596
+1   DecisionTree                  0.3924                         0.5120
+2      GradBoost                  0.0990                         0.3276
+3         LogReg                  0.1340                         0.0000
+4            kNN                  0.0614                         0.0008
+           model  selected  accuracy  macro_f1  precision_0  recall_0      f1_0  precision_1  recall_1      f1_1   roc_auc    pr_auc    tn    fp   fn    tp
+0         LogReg     False  0.844435  0.773076     0.878074  0.923740  0.900328     0.709744  0.592466  0.645824  0.896978  0.734231  6856   566  952  1384
+1  CategoricalNB     False  0.815638  0.772000     0.925662  0.823767  0.871747     0.585157  0.789812  0.672254  0.897359  0.745765  6114  1308  491  1845
+2            kNN     False  0.843923  0.775649     0.882109  0.917408  0.899412     0.699362  0.610445  0.651886  0.900654  0.747449  6809   613  910  1426
+3   DecisionTree      True  0.861754  0.794332     0.883251  0.942873  0.912089     0.768937  0.604024  0.676576  0.908028  0.788840  6998   424  925  1411
+4   RandomForest     False  0.866059  0.800527     0.885610  0.946106  0.914859     0.781301  0.611729  0.686194  0.918787  0.810988  7022   400  907  1429
+5       AdaBoost     False  0.858065  0.789212     0.881461  0.939774  0.909684     0.757724  0.598459  0.668740  0.911123  0.788997  6975   447  938  1398
+6      GradBoost     False  0.873335  0.816579     0.898377  0.939774  0.918609     0.775827  0.662243  0.714550  0.926483  0.820783  6975   447  789  1547
+{'selected_model': 'DecisionTree', 'selected_test_macro_f1_ci95': array([0.78451689, 0.80410989]), 'fit_times_s': {'LogReg': 1.8017646950002018, 'CategoricalNB': 0.13415497300002244, 'kNN': 0.10779819800018231, 'DecisionTree': 0.2357939010003065, 'RandomForest': 2.9261952360002397, 'AdaBoost': 13.733363626000028, 'GradBoost': 8.28162374800013}, 'predict_times_s': {'LogReg': 0.03955697599985797, 'CategoricalNB': 0.012634717000310047, 'kNN': 2.8037283389999175, 'DecisionTree': 0.014785004000259505, 'RandomForest': 0.15256944499969904, 'AdaBoost': 0.6109725249998519, 'GradBoost': 0.033907616999840684}, 'robust_drop_s1': {'LogReg': np.float64(0.060024008001374085), 'CategoricalNB': np.float64(0.05244312839569065), 'kNN': np.float64(0.04700442119888204), 'DecisionTree': np.float64(0.14208212339761495), 'RandomForest': np.float64(0.14975082954506913), 'AdaBoost': np.float64(0.1118774249898119), 'GradBoost': np.float64(0.17063066942671923)}, 'pairs': [('GradBoost', 'RandomForest'), ('GradBoost', 'LogReg')], 'val_ranking': ['GradBoost', 'RandomForest', 'DecisionTree', 'AdaBoost', 'kNN', 'CategoricalNB', 'LogReg'], 'diag': {'gb_capgain_splits': 114, 'gb_capgain_splits_below_1000': 7, 'share_val_capgain_zero': 0.9163763066202091}, 'test_ranking': ['GradBoost', 'RandomForest', 'DecisionTree', 'AdaBoost', 'kNN', 'LogReg', 'CategoricalNB']}

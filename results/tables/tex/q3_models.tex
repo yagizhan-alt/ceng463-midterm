@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+model & selected hyper-params & CV RMSE & CV sd & CV-train RMSE & val MAE & val RMSE & val $R^2$ \\
+\midrule
+Dummy (mean) &  & 115.5 & 1.7 & 115.5 & 90.8 & 115.0 & -0.000 \\
+OLS &  & 68.4 & 0.9 & 67.9 & 49.1 & 67.7 & 0.653 \\
+Ridge & alpha: 1.0 & 68.4 & 0.9 & 67.9 & 49.1 & 67.7 & 0.653 \\
+Lasso & alpha: 398.10 & 68.4 & 1.0 & 68.0 & 49.2 & 68.0 & 0.650 \\
+DecisionTree & max\_depth: 12, min\_samples\_leaf: 20 & 59.5 & 1.3 & 49.8 & 38.9 & 57.7 & 0.749 \\
+RandomForest & max\_features: 0.33, min\_samples\_leaf: 1 & 50.0 & 0.6 & 18.4 & 32.7 & 49.0 & 0.819 \\
+\bottomrule
+\end{tabular}

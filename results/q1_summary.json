@@ -1,0 +1,90 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "raw_shape": [
+    48842,
+    15
+  ],
+  "exact_duplicates": 52,
+  "class_counts_raw": {
+    "<=50K": 37155,
+    ">50K": 11687
+  },
+  "education_to_num_one_to_one": true,
+  "capital_gain_99999": 244,
+  "hours_99": 137,
+  "age_90": 55,
+  "rows_with_any_missing": 3620,
+  "missing_workclass_and_occupation_together": 2799,
+  "workclass_never_worked": 10,
+  "relationship_by_sex": {
+    "Female": {
+      "Husband": 1,
+      "Not-in-family": 5870,
+      "Other-relative": 689,
+      "Own-child": 3376,
+      "Unmarried": 3928,
+      "Wife": 2328
+    },
+    "Male": {
+      "Husband": 19715,
+      "Not-in-family": 6713,
+      "Other-relative": 817,
+      "Own-child": 4205,
+      "Unmarried": 1197,
+      "Wife": 3
+    }
+  },
+  "pos_rate_occupation_missing": 0.09433962264150944,
+  "pos_rate_occupation_present": 0.24812634414441814,
+  "clean_shape": [
+    48790,
+    12
+  ],
+  "class_counts_clean": {
+    "0": 37109,
+    "1": 11681
+  },
+  "positive_rate": 0.23941381430621028,
+  "split_sizes": {
+    "train": 29274,
+    "val": 9758,
+    "test": 9758
+  },
+  "split_pos_rates": {
+    "train": 0.23942747830839653,
+    "val": 0.23939331830293092,
+    "test": 0.23939331830293092
+  },
+  "n_features_linear": 81,
+  "n_features_tree": 81,
+  "test_levels_unseen_in_train": {
+    "workclass": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "native-country": 0
+  },
+  "armed_forces_total": 15,
+  "armed_forces_in_test_min_max": [
+    0,
+    8
+  ],
+  "leak_scaling": {
+    "valid_mean": 0.9004432612661768,
+    "valid_std": 0.003580561971172521,
+    "invalid_mean": 0.9004937102005549,
+    "invalid_std": 0.003629503780843948
+  }
+}

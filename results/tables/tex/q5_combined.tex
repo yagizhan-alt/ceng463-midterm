@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+model & CV Macro-F1 & val Macro-F1 & noisy val F1 & criteria score & test Acc & test Macro-F1 & test Recall$_1$ & test ROC-AUC & test PR-AUC \\
+\midrule
+LogReg & 0.775 $\pm$ 0.003 & 0.778 & 0.732 & 0.477 & 0.844 & 0.773 & 0.592 & 0.897 & 0.734 \\
+CategoricalNB & 0.774 $\pm$ 0.002 & 0.780 & 0.748 & 0.547 & 0.816 & 0.772 & 0.790 & 0.897 & 0.746 \\
+kNN & 0.774 $\pm$ 0.007 & 0.785 & 0.753 & 0.479 & 0.844 & 0.776 & 0.610 & 0.901 & 0.747 \\
+DecisionTree $\star$ & 0.794 $\pm$ 0.006 & 0.796 & 0.701 & 0.603 & 0.862 & 0.794 & 0.604 & 0.908 & 0.789 \\
+RandomForest & 0.798 $\pm$ 0.005 & 0.802 & 0.706 & 0.483 & 0.866 & 0.801 & 0.612 & 0.919 & 0.811 \\
+AdaBoost & 0.789 $\pm$ 0.004 & 0.792 & 0.725 & 0.400 & 0.858 & 0.789 & 0.598 & 0.911 & 0.789 \\
+GradBoost & 0.815 $\pm$ 0.006 & 0.819 & 0.680 & 0.575 & 0.873 & 0.817 & 0.662 & 0.926 & 0.821 \\
+\bottomrule
+\end{tabular}

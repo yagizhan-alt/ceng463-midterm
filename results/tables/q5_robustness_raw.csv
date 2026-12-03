@@ -1,0 +1,358 @@
+scenario,severity,seed,model,macro_f1
+numeric noise,0.0,0,LogReg,0.7780483464611176
+numeric noise,0.0,0,CategoricalNB,0.7801988312324766
+numeric noise,0.0,0,kNN,0.785273909125191
+numeric noise,0.0,0,DecisionTree,0.795796105573543
+numeric noise,0.0,0,RandomForest,0.8022906286458809
+numeric noise,0.0,0,AdaBoost,0.7916315254489947
+numeric noise,0.0,0,GradBoost,0.8191243039490621
+numeric noise,0.0,1,LogReg,0.7780483464611176
+numeric noise,0.0,1,CategoricalNB,0.7801988312324766
+numeric noise,0.0,1,kNN,0.785273909125191
+numeric noise,0.0,1,DecisionTree,0.795796105573543
+numeric noise,0.0,1,RandomForest,0.8022906286458809
+numeric noise,0.0,1,AdaBoost,0.7916315254489947
+numeric noise,0.0,1,GradBoost,0.8191243039490621
+numeric noise,0.0,2,LogReg,0.7780483464611176
+numeric noise,0.0,2,CategoricalNB,0.7801988312324766
+numeric noise,0.0,2,kNN,0.785273909125191
+numeric noise,0.0,2,DecisionTree,0.795796105573543
+numeric noise,0.0,2,RandomForest,0.8022906286458809
+numeric noise,0.0,2,AdaBoost,0.7916315254489947
+numeric noise,0.0,2,GradBoost,0.8191243039490621
+numeric noise,0.1,0,LogReg,0.7663663420570481
+numeric noise,0.1,0,CategoricalNB,0.7794905007938213
+numeric noise,0.1,0,kNN,0.7836609966483828
+numeric noise,0.1,0,DecisionTree,0.7785946804168473
+numeric noise,0.1,0,RandomForest,0.7906958031786508
+numeric noise,0.1,0,AdaBoost,0.7907337289020749
+numeric noise,0.1,0,GradBoost,0.7395578252548958
+numeric noise,0.1,1,LogReg,0.7648644928728932
+numeric noise,0.1,1,CategoricalNB,0.7851418090237743
+numeric noise,0.1,1,kNN,0.7832091572776652
+numeric noise,0.1,1,DecisionTree,0.7795890404139714
+numeric noise,0.1,1,RandomForest,0.7911639070341145
+numeric noise,0.1,1,AdaBoost,0.7891659239508064
+numeric noise,0.1,1,GradBoost,0.7459508870336772
+numeric noise,0.1,2,LogReg,0.7663431602471329
+numeric noise,0.1,2,CategoricalNB,0.7843018422474479
+numeric noise,0.1,2,kNN,0.7828413250969137
+numeric noise,0.1,2,DecisionTree,0.7791193494900515
+numeric noise,0.1,2,RandomForest,0.7902857305755531
+numeric noise,0.1,2,AdaBoost,0.7898840358503536
+numeric noise,0.1,2,GradBoost,0.7371693174764476
+numeric noise,0.25,0,LogReg,0.7552535196463197
+numeric noise,0.25,0,CategoricalNB,0.7731717439936079
+numeric noise,0.25,0,kNN,0.7730540587750837
+numeric noise,0.25,0,DecisionTree,0.7596683098842205
+numeric noise,0.25,0,RandomForest,0.7763278898354115
+numeric noise,0.25,0,AdaBoost,0.7805236225741313
+numeric noise,0.25,0,GradBoost,0.720517068185991
+numeric noise,0.25,1,LogReg,0.7569302467120784
+numeric noise,0.25,1,CategoricalNB,0.779826825944585
+numeric noise,0.25,1,kNN,0.7723545965898484
+numeric noise,0.25,1,DecisionTree,0.7591842051567003
+numeric noise,0.25,1,RandomForest,0.7707662412993039
+numeric noise,0.25,1,AdaBoost,0.7753832556605144
+numeric noise,0.25,1,GradBoost,0.7202683003238675
+numeric noise,0.25,2,LogReg,0.7546928965889118
+numeric noise,0.25,2,CategoricalNB,0.7797486822502384
+numeric noise,0.25,2,kNN,0.7740482024853625
+numeric noise,0.25,2,DecisionTree,0.7595300246728752
+numeric noise,0.25,2,RandomForest,0.7737739491575308
+numeric noise,0.25,2,AdaBoost,0.7786485051569227
+numeric noise,0.25,2,GradBoost,0.7217983995135743
+numeric noise,0.5,0,LogReg,0.741900926802596
+numeric noise,0.5,0,CategoricalNB,0.759092599972498
+numeric noise,0.5,0,kNN,0.7587243624414621
+numeric noise,0.5,0,DecisionTree,0.7174663387511986
+numeric noise,0.5,0,RandomForest,0.730087644857419
+numeric noise,0.5,0,AdaBoost,0.7475474135445472
+numeric noise,0.5,0,GradBoost,0.6864872224171994
+numeric noise,0.5,1,LogReg,0.7431531555221791
+numeric noise,0.5,1,CategoricalNB,0.7639431954057805
+numeric noise,0.5,1,kNN,0.7618423712266849
+numeric noise,0.5,1,DecisionTree,0.7226694080600389
+numeric noise,0.5,1,RandomForest,0.736933179654085
+numeric noise,0.5,1,AdaBoost,0.7465016307464438
+numeric noise,0.5,1,GradBoost,0.6912206815654047
+numeric noise,0.5,2,LogReg,0.7435365913988385
+numeric noise,0.5,2,CategoricalNB,0.7654672700027892
+numeric noise,0.5,2,kNN,0.76417034060276
+numeric noise,0.5,2,DecisionTree,0.721236204276692
+numeric noise,0.5,2,RandomForest,0.7334524562513177
+numeric noise,0.5,2,AdaBoost,0.752260309012489
+numeric noise,0.5,2,GradBoost,0.6928844815472609
+numeric noise,1.0,0,LogReg,0.7190268923769219
+numeric noise,1.0,0,CategoricalNB,0.7282934327778028
+numeric noise,1.0,0,kNN,0.7384839389229967
+numeric noise,1.0,0,DecisionTree,0.6556385719864817
+numeric noise,1.0,0,RandomForest,0.6548115048051921
+numeric noise,1.0,0,AdaBoost,0.6832748386667151
+numeric noise,1.0,0,GradBoost,0.6484306122295149
+numeric noise,1.0,1,LogReg,0.7152720870532701
+numeric noise,1.0,1,CategoricalNB,0.725107738782383
+numeric noise,1.0,1,kNN,0.7347331281192631
+numeric noise,1.0,1,DecisionTree,0.6555586267017528
+numeric noise,1.0,1,RandomForest,0.6507443895128207
+numeric noise,1.0,1,AdaBoost,0.6773676968010716
+numeric noise,1.0,1,GradBoost,0.64853582131229
+numeric noise,1.0,2,LogReg,0.7197740359490388
+numeric noise,1.0,2,CategoricalNB,0.7298659369501721
+numeric noise,1.0,2,kNN,0.7415913967366669
+numeric noise,1.0,2,DecisionTree,0.6499447478395498
+numeric noise,1.0,2,RandomForest,0.6520635029844225
+numeric noise,1.0,2,AdaBoost,0.6786197659097619
+numeric noise,1.0,2,GradBoost,0.6485144700252242
+numeric noise,2.0,0,LogReg,0.6809475985631097
+numeric noise,2.0,0,CategoricalNB,0.686959126200474
+numeric noise,2.0,0,kNN,0.7095988506645341
+numeric noise,2.0,0,DecisionTree,0.5970732991418239
+numeric noise,2.0,0,RandomForest,0.5819045953362796
+numeric noise,2.0,0,AdaBoost,0.634142361883902
+numeric noise,2.0,0,GradBoost,0.6047469180565628
+numeric noise,2.0,1,LogReg,0.6737950142861919
+numeric noise,2.0,1,CategoricalNB,0.6878735985720372
+numeric noise,2.0,1,kNN,0.7029612108695671
+numeric noise,2.0,1,DecisionTree,0.5889958735076402
+numeric noise,2.0,1,RandomForest,0.5741049406629343
+numeric noise,2.0,1,AdaBoost,0.623685492625083
+numeric noise,2.0,1,GradBoost,0.5979448132079126
+numeric noise,2.0,2,LogReg,0.679312089097929
+numeric noise,2.0,2,CategoricalNB,0.6872355081003356
+numeric noise,2.0,2,kNN,0.7077282604603659
+numeric noise,2.0,2,DecisionTree,0.5940777702781163
+numeric noise,2.0,2,RandomForest,0.5782292844445531
+numeric noise,2.0,2,AdaBoost,0.6210062882050112
+numeric noise,2.0,2,GradBoost,0.597985354944796
+"noise, capital cols clean",0.0,0,LogReg,0.7780483464611176
+"noise, capital cols clean",0.0,0,CategoricalNB,0.7801988312324766
+"noise, capital cols clean",0.0,0,kNN,0.785273909125191
+"noise, capital cols clean",0.0,0,DecisionTree,0.795796105573543
+"noise, capital cols clean",0.0,0,RandomForest,0.8022906286458809
+"noise, capital cols clean",0.0,0,AdaBoost,0.7916315254489947
+"noise, capital cols clean",0.0,0,GradBoost,0.8191243039490621
+"noise, capital cols clean",0.0,1,LogReg,0.7780483464611176
+"noise, capital cols clean",0.0,1,CategoricalNB,0.7801988312324766
+"noise, capital cols clean",0.0,1,kNN,0.785273909125191
+"noise, capital cols clean",0.0,1,DecisionTree,0.795796105573543
+"noise, capital cols clean",0.0,1,RandomForest,0.8022906286458809
+"noise, capital cols clean",0.0,1,AdaBoost,0.7916315254489947
+"noise, capital cols clean",0.0,1,GradBoost,0.8191243039490621
+"noise, capital cols clean",0.0,2,LogReg,0.7780483464611176
+"noise, capital cols clean",0.0,2,CategoricalNB,0.7801988312324766
+"noise, capital cols clean",0.0,2,kNN,0.785273909125191
+"noise, capital cols clean",0.0,2,DecisionTree,0.795796105573543
+"noise, capital cols clean",0.0,2,RandomForest,0.8022906286458809
+"noise, capital cols clean",0.0,2,AdaBoost,0.7916315254489947
+"noise, capital cols clean",0.0,2,GradBoost,0.8191243039490621
+"noise, capital cols clean",0.1,0,LogReg,0.7758378810795087
+"noise, capital cols clean",0.1,0,CategoricalNB,0.7802297453683671
+"noise, capital cols clean",0.1,0,kNN,0.7825381078971758
+"noise, capital cols clean",0.1,0,DecisionTree,0.7925827237879168
+"noise, capital cols clean",0.1,0,RandomForest,0.7992062390771739
+"noise, capital cols clean",0.1,0,AdaBoost,0.794740839063008
+"noise, capital cols clean",0.1,0,GradBoost,0.8198445507937552
+"noise, capital cols clean",0.1,1,LogReg,0.7753030263330276
+"noise, capital cols clean",0.1,1,CategoricalNB,0.786102071440383
+"noise, capital cols clean",0.1,1,kNN,0.7841572926773106
+"noise, capital cols clean",0.1,1,DecisionTree,0.7938209179061244
+"noise, capital cols clean",0.1,1,RandomForest,0.8006517679355935
+"noise, capital cols clean",0.1,1,AdaBoost,0.7932402307894046
+"noise, capital cols clean",0.1,1,GradBoost,0.8187205305328409
+"noise, capital cols clean",0.1,2,LogReg,0.775610922813247
+"noise, capital cols clean",0.1,2,CategoricalNB,0.7851521376247563
+"noise, capital cols clean",0.1,2,kNN,0.7845373825379938
+"noise, capital cols clean",0.1,2,DecisionTree,0.7935275427068724
+"noise, capital cols clean",0.1,2,RandomForest,0.7987743861556622
+"noise, capital cols clean",0.1,2,AdaBoost,0.7941165286076177
+"noise, capital cols clean",0.1,2,GradBoost,0.8183056907681499
+"noise, capital cols clean",0.25,0,LogReg,0.7721649107640166
+"noise, capital cols clean",0.25,0,CategoricalNB,0.7767695619358024
+"noise, capital cols clean",0.25,0,kNN,0.780963808588742
+"noise, capital cols clean",0.25,0,DecisionTree,0.7891783985196386
+"noise, capital cols clean",0.25,0,RandomForest,0.7966179066854124
+"noise, capital cols clean",0.25,0,AdaBoost,0.788207908335923
+"noise, capital cols clean",0.25,0,GradBoost,0.8091347608303145
+"noise, capital cols clean",0.25,1,LogReg,0.7713083706576329
+"noise, capital cols clean",0.25,1,CategoricalNB,0.7820077121772733
+"noise, capital cols clean",0.25,1,kNN,0.7804098221434652
+"noise, capital cols clean",0.25,1,DecisionTree,0.7857424252304588
+"noise, capital cols clean",0.25,1,RandomForest,0.7911131862403611
+"noise, capital cols clean",0.25,1,AdaBoost,0.7865884020123257
+"noise, capital cols clean",0.25,1,GradBoost,0.8118017280393348
+"noise, capital cols clean",0.25,2,LogReg,0.7722139096155678
+"noise, capital cols clean",0.25,2,CategoricalNB,0.78145858278837
+"noise, capital cols clean",0.25,2,kNN,0.7795526004434856
+"noise, capital cols clean",0.25,2,DecisionTree,0.7864767547742826
+"noise, capital cols clean",0.25,2,RandomForest,0.7913435368741126
+"noise, capital cols clean",0.25,2,AdaBoost,0.7868479074540443
+"noise, capital cols clean",0.25,2,GradBoost,0.8127846342081456
+"noise, capital cols clean",0.5,0,LogReg,0.7660716372648025
+"noise, capital cols clean",0.5,0,CategoricalNB,0.7692818387793927
+"noise, capital cols clean",0.5,0,kNN,0.7750263077528596
+"noise, capital cols clean",0.5,0,DecisionTree,0.7750944243704238
+"noise, capital cols clean",0.5,0,RandomForest,0.7807708913199013
+"noise, capital cols clean",0.5,0,AdaBoost,0.7775782222503533
+"noise, capital cols clean",0.5,0,GradBoost,0.7948200030251331
+"noise, capital cols clean",0.5,1,LogReg,0.7661994693897185
+"noise, capital cols clean",0.5,1,CategoricalNB,0.7738530346034709
+"noise, capital cols clean",0.5,1,kNN,0.7772930997371943
+"noise, capital cols clean",0.5,1,DecisionTree,0.7710314746134556
+"noise, capital cols clean",0.5,1,RandomForest,0.776874768478917
+"noise, capital cols clean",0.5,1,AdaBoost,0.7732489476906617
+"noise, capital cols clean",0.5,1,GradBoost,0.7923135632140208
+"noise, capital cols clean",0.5,2,LogReg,0.7685346670159194
+"noise, capital cols clean",0.5,2,CategoricalNB,0.7750408857997396
+"noise, capital cols clean",0.5,2,kNN,0.7770716082399567
+"noise, capital cols clean",0.5,2,DecisionTree,0.7727448110906544
+"noise, capital cols clean",0.5,2,RandomForest,0.7754453818189477
+"noise, capital cols clean",0.5,2,AdaBoost,0.7753436952206403
+"noise, capital cols clean",0.5,2,GradBoost,0.8015454106877513
+"noise, capital cols clean",1.0,0,LogReg,0.755889056746657
+"noise, capital cols clean",1.0,0,CategoricalNB,0.7521126235822981
+"noise, capital cols clean",1.0,0,kNN,0.7659483758330163
+"noise, capital cols clean",1.0,0,DecisionTree,0.7443906576866166
+"noise, capital cols clean",1.0,0,RandomForest,0.7492412388963703
+"noise, capital cols clean",1.0,0,AdaBoost,0.7526632183965497
+"noise, capital cols clean",1.0,0,GradBoost,0.7649954617195327
+"noise, capital cols clean",1.0,1,LogReg,0.7542463172444498
+"noise, capital cols clean",1.0,1,CategoricalNB,0.756565589199437
+"noise, capital cols clean",1.0,1,kNN,0.7663240484782037
+"noise, capital cols clean",1.0,1,DecisionTree,0.7463254430803086
+"noise, capital cols clean",1.0,1,RandomForest,0.7485457234984152
+"noise, capital cols clean",1.0,1,AdaBoost,0.750618168791021
+"noise, capital cols clean",1.0,1,GradBoost,0.7649660808505574
+"noise, capital cols clean",1.0,2,LogReg,0.7527738393563703
+"noise, capital cols clean",1.0,2,CategoricalNB,0.7536005861209778
+"noise, capital cols clean",1.0,2,kNN,0.7621410609471748
+"noise, capital cols clean",1.0,2,DecisionTree,0.7390558957294813
+"noise, capital cols clean",1.0,2,RandomForest,0.7483287377346213
+"noise, capital cols clean",1.0,2,AdaBoost,0.7446660151159317
+"noise, capital cols clean",1.0,2,GradBoost,0.7652700188602474
+"noise, capital cols clean",2.0,0,LogReg,0.7202654081121185
+"noise, capital cols clean",2.0,0,CategoricalNB,0.7141396354341527
+"noise, capital cols clean",2.0,0,kNN,0.7391367114258278
+"noise, capital cols clean",2.0,0,DecisionTree,0.7021395305750844
+"noise, capital cols clean",2.0,0,RandomForest,0.7101041911979245
+"noise, capital cols clean",2.0,0,AdaBoost,0.7139547733599586
+"noise, capital cols clean",2.0,0,GradBoost,0.7138297696814884
+"noise, capital cols clean",2.0,1,LogReg,0.7198268930921488
+"noise, capital cols clean",2.0,1,CategoricalNB,0.7245736344337159
+"noise, capital cols clean",2.0,1,kNN,0.7436384608688082
+"noise, capital cols clean",2.0,1,DecisionTree,0.7119439305120758
+"noise, capital cols clean",2.0,1,RandomForest,0.7195807918260808
+"noise, capital cols clean",2.0,1,AdaBoost,0.7186601215723418
+"noise, capital cols clean",2.0,1,GradBoost,0.7191250093647954
+"noise, capital cols clean",2.0,2,LogReg,0.7188327151038746
+"noise, capital cols clean",2.0,2,CategoricalNB,0.7225067076166913
+"noise, capital cols clean",2.0,2,kNN,0.7364322377128775
+"noise, capital cols clean",2.0,2,DecisionTree,0.7027647486009236
+"noise, capital cols clean",2.0,2,RandomForest,0.7122235924175249
+"noise, capital cols clean",2.0,2,AdaBoost,0.7086713219547105
+"noise, capital cols clean",2.0,2,GradBoost,0.7153210168825004
+missing features,0.0,0,LogReg,0.7780483464611176
+missing features,0.0,0,CategoricalNB,0.7801988312324766
+missing features,0.0,0,kNN,0.785273909125191
+missing features,0.0,0,DecisionTree,0.795796105573543
+missing features,0.0,0,RandomForest,0.8022906286458809
+missing features,0.0,0,AdaBoost,0.7916315254489947
+missing features,0.0,0,GradBoost,0.8191243039490621
+missing features,0.0,1,LogReg,0.7780483464611176
+missing features,0.0,1,CategoricalNB,0.7801988312324766
+missing features,0.0,1,kNN,0.785273909125191
+missing features,0.0,1,DecisionTree,0.795796105573543
+missing features,0.0,1,RandomForest,0.8022906286458809
+missing features,0.0,1,AdaBoost,0.7916315254489947
+missing features,0.0,1,GradBoost,0.8191243039490621
+missing features,0.0,2,LogReg,0.7780483464611176
+missing features,0.0,2,CategoricalNB,0.7801988312324766
+missing features,0.0,2,kNN,0.785273909125191
+missing features,0.0,2,DecisionTree,0.795796105573543
+missing features,0.0,2,RandomForest,0.8022906286458809
+missing features,0.0,2,AdaBoost,0.7916315254489947
+missing features,0.0,2,GradBoost,0.8191243039490621
+missing features,0.1,0,LogReg,0.7559206657061597
+missing features,0.1,0,CategoricalNB,0.7638953816969741
+missing features,0.1,0,kNN,0.7746268235958527
+missing features,0.1,0,DecisionTree,0.7699971626067699
+missing features,0.1,0,RandomForest,0.7784857836936909
+missing features,0.1,0,AdaBoost,0.7818891730756
+missing features,0.1,0,GradBoost,0.797729424535806
+missing features,0.1,1,LogReg,0.748839606219964
+missing features,0.1,1,CategoricalNB,0.7618986087648307
+missing features,0.1,1,kNN,0.770047359615142
+missing features,0.1,1,DecisionTree,0.7635563437266434
+missing features,0.1,1,RandomForest,0.7715460687165799
+missing features,0.1,1,AdaBoost,0.7698025284732573
+missing features,0.1,1,GradBoost,0.7928056315864573
+missing features,0.1,2,LogReg,0.7559995171414775
+missing features,0.1,2,CategoricalNB,0.7649400585434168
+missing features,0.1,2,kNN,0.7771286973645184
+missing features,0.1,2,DecisionTree,0.7691080918645976
+missing features,0.1,2,RandomForest,0.7786296482840465
+missing features,0.1,2,AdaBoost,0.7746644047733914
+missing features,0.1,2,GradBoost,0.7949158620209144
+missing features,0.2,0,LogReg,0.7336841251547161
+missing features,0.2,0,CategoricalNB,0.7431993862967399
+missing features,0.2,0,kNN,0.7584498306187869
+missing features,0.2,0,DecisionTree,0.7343881835826742
+missing features,0.2,0,RandomForest,0.7436249141898809
+missing features,0.2,0,AdaBoost,0.7627255952390113
+missing features,0.2,0,GradBoost,0.76873494944777
+missing features,0.2,1,LogReg,0.7285854189453624
+missing features,0.2,1,CategoricalNB,0.7456216025320466
+missing features,0.2,1,kNN,0.7496629722419128
+missing features,0.2,1,DecisionTree,0.7326386148189461
+missing features,0.2,1,RandomForest,0.7380060452607957
+missing features,0.2,1,AdaBoost,0.750612203808852
+missing features,0.2,1,GradBoost,0.7675048943579219
+missing features,0.2,2,LogReg,0.7285772231722338
+missing features,0.2,2,CategoricalNB,0.7396757518683668
+missing features,0.2,2,kNN,0.750068847830297
+missing features,0.2,2,DecisionTree,0.7386479000490601
+missing features,0.2,2,RandomForest,0.7488656709316603
+missing features,0.2,2,AdaBoost,0.7561071930214031
+missing features,0.2,2,GradBoost,0.7702750389206019
+missing features,0.3,0,LogReg,0.7049131480017834
+missing features,0.3,0,CategoricalNB,0.7274308578941597
+missing features,0.3,0,kNN,0.7312542713884032
+missing features,0.3,0,DecisionTree,0.6920387513695947
+missing features,0.3,0,RandomForest,0.6955441031691618
+missing features,0.3,0,AdaBoost,0.7274596256564817
+missing features,0.3,0,GradBoost,0.7265579241675784
+missing features,0.3,1,LogReg,0.7062399499547798
+missing features,0.3,1,CategoricalNB,0.72113201416433
+missing features,0.3,1,kNN,0.724194736910764
+missing features,0.3,1,DecisionTree,0.6949540595410183
+missing features,0.3,1,RandomForest,0.7037808413553026
+missing features,0.3,1,AdaBoost,0.726907540686858
+missing features,0.3,1,GradBoost,0.7344086495909514
+missing features,0.3,2,LogReg,0.7088443919966938
+missing features,0.3,2,CategoricalNB,0.7212019965778736
+missing features,0.3,2,kNN,0.724733740247744
+missing features,0.3,2,DecisionTree,0.7005271610851602
+missing features,0.3,2,RandomForest,0.7097388303884824
+missing features,0.3,2,AdaBoost,0.7329959115559168
+missing features,0.3,2,GradBoost,0.738057268943383
+missing features,0.5,0,LogReg,0.6595809159737458
+missing features,0.5,0,CategoricalNB,0.6720201373200507
+missing features,0.5,0,kNN,0.64211753796118
+missing features,0.5,0,DecisionTree,0.6092482780774944
+missing features,0.5,0,RandomForest,0.6059582820110053
+missing features,0.5,0,AdaBoost,0.6659515611212513
+missing features,0.5,0,GradBoost,0.6474266531549463
+missing features,0.5,1,LogReg,0.6607825497330697
+missing features,0.5,1,CategoricalNB,0.6645248130801005
+missing features,0.5,1,kNN,0.6414799468913104
+missing features,0.5,1,DecisionTree,0.6113186524918296
+missing features,0.5,1,RandomForest,0.6108750956112394
+missing features,0.5,1,AdaBoost,0.6603779750861539
+missing features,0.5,1,GradBoost,0.6518622597297346
+missing features,0.5,2,LogReg,0.6656418757721975
+missing features,0.5,2,CategoricalNB,0.671479799491723
+missing features,0.5,2,kNN,0.6477672672242736
+missing features,0.5,2,DecisionTree,0.6241913905612178
+missing features,0.5,2,RandomForest,0.6216425168392256
+missing features,0.5,2,AdaBoost,0.6700810900100931
+missing features,0.5,2,GradBoost,0.6530583652388626

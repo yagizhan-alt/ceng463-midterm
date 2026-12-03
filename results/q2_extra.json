@@ -1,0 +1,6 @@
+{
+  "best_threshold_val": 0.37999999999999995,
+  "best_threshold_macro_f1": 0.7898322088679757,
+  "acc_dummy": 0.760606681697069,
+  "error_candidate": "kNN"
+}

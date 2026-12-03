@@ -1,0 +1,67 @@
+{
+  "selected_model": "DecisionTree",
+  "selected_test_macro_f1_ci95": [
+    0.7845168904141838,
+    0.8041098895304508
+  ],
+  "fit_times_s": {
+    "LogReg": 1.8017646950002018,
+    "CategoricalNB": 0.13415497300002244,
+    "kNN": 0.10779819800018231,
+    "DecisionTree": 0.2357939010003065,
+    "RandomForest": 2.9261952360002397,
+    "AdaBoost": 13.733363626000028,
+    "GradBoost": 8.28162374800013
+  },
+  "predict_times_s": {
+    "LogReg": 0.03955697599985797,
+    "CategoricalNB": 0.012634717000310047,
+    "kNN": 2.8037283389999175,
+    "DecisionTree": 0.014785004000259505,
+    "RandomForest": 0.15256944499969904,
+    "AdaBoost": 0.6109725249998519,
+    "GradBoost": 0.033907616999840684
+  },
+  "robust_drop_s1": {
+    "LogReg": 0.060024008001374085,
+    "CategoricalNB": 0.05244312839569065,
+    "kNN": 0.04700442119888204,
+    "DecisionTree": 0.14208212339761495,
+    "RandomForest": 0.14975082954506913,
+    "AdaBoost": 0.1118774249898119,
+    "GradBoost": 0.17063066942671923
+  },
+  "pairs": [
+    [
+      "GradBoost",
+      "RandomForest"
+    ],
+    [
+      "GradBoost",
+      "LogReg"
+    ]
+  ],
+  "val_ranking": [
+    "GradBoost",
+    "RandomForest",
+    "DecisionTree",
+    "AdaBoost",
+    "kNN",
+    "CategoricalNB",
+    "LogReg"
+  ],
+  "diag": {
+    "gb_capgain_splits": 114,
+    "gb_capgain_splits_below_1000": 7,
+    "share_val_capgain_zero": 0.9163763066202091
+  },
+  "test_ranking": [
+    "GradBoost",
+    "RandomForest",
+    "DecisionTree",
+    "AdaBoost",
+    "kNN",
+    "LogReg",
+    "CategoricalNB"
+  ]
+}

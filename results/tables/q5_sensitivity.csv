@@ -1,0 +1,7 @@
+weighting,winner,runner_up,margin
+main (0.40/0.20/0.15/0.15/0.10),DecisionTree,GradBoost,0.028417438558167807
+performance only,GradBoost,RandomForest,0.40981820833079374
+equal weights,DecisionTree,CategoricalNB,0.010714261984558382
+interpretability-heavy,DecisionTree,LogReg,0.08251539740853153
+deployment/cost-heavy,DecisionTree,CategoricalNB,0.018801669544517896
+robustness-heavy,kNN,CategoricalNB,0.010401370377500552
